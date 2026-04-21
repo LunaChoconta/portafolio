@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio — Luna Alexandra Choconta Celis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <img src="" alt="" id="lightboxImg">
+  </div>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+  <div class="stars" id="stars"></div>
+
+  <!-- ═══════════ NAVEGACIÓN ═══════════ -->
+  <nav>
+    <div class="nav-logo">LUNA</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#mockups">Proyectos UI</a></li>
+      <li><a href="#personaje">Personajes</a></li>
+      <li><a href="#videojuegos">Videojuegos</a></li>
+      <li><a href="#modelado3d">3D</a></li>
+      <li><a href="#ilustracion">Ilustración</a></li>
+      <li><a href="#animacion">Animación</a></li>
+      <li><a href="#gamejams">Game Jams</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <div class="hero-photo-wrap reveal">
+      <img src="img/meow.jpg.jpeg" alt="Luna Alexandra Choconta Celis" class="hero-photo">
+    </div>
+    <p class="hero-eyebrow reveal">✦ Portafolio Creativo ✦</p>
+    <h1 class="hero-title reveal">Luna Alexandra<br/>Choconta Celis</h1>
+    <p class="hero-sub reveal">Ingeniera en Multimedia</p>
+    <div class="divider-orn reveal"><span>⸻</span></div>
+    <p class="hero-bio reveal">
+      Ingeniera en multimedia con enfoque en <em>UI/UX</em>,
+      <em>ilustración</em>, <em>animación 2D &amp; 3D</em> y <em>game art</em>,
+      capaz de transformar ideas en piezas visuales coherentes y listas para producción.
+      Directora de arte, creadora de mundos, mascotas y experiencias interactivas
+      desde Bogotá, Colombia.
+    </p>
+    <div class="skills-row reveal">
+      <span class="skill-tag">UI / UX</span>
+      <span class="skill-tag">Ilustración</span>
+      <span class="skill-tag">Animación 2D</span>
+      <span class="skill-tag">Diseño de Personajes</span>
+      <span class="skill-tag">Modelado 3D</span>
+      <span class="skill-tag">Videojuegos</span>
+      <span class="skill-tag">Game Art</span>
+      <span class="skill-tag">Figma</span>
+      <span class="skill-tag">Maya</span>
+      <span class="skill-tag">Pixel Art</span>
+      <span class="skill-tag">Dirección de Arte</span>
+    </div>
+    <a href="#mockups" class="btn-cta reveal">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+      Ver portafolio
+    </a>
+  </section>
+
+  <!-- ═══════════ SOBRE MÍ ═══════════ -->
+  <section id="sobre-mi" class="bg-alt">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ I ✦</span>
+      <h2 class="sec-title">Perfil Profesional</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="container text-center reveal">
+      <p class="bio-text">
+        He trabajado como <span class="c-gold">Directora de Arte</span> en juegos educativos para niños,
+        diseñando interfaces, personajes y todos los visuales del proyecto.
+        Además, he desarrollado <span class="c-purple">mockups y prototipos</span>
+        de aplicaciones y páginas web, incluyendo mascotas e identidad visual completa.
+      </p>
+      <p class="bio-text" style="margin-top:1.2rem;">
+        Creo recursos para <span class="c-red">videojuegos</span>
+        (personajes, fondos, sprites, pixel art y animaciones),
+        y domino el ciclo completo desde concept art hasta
+        <span class="c-gold">modelado y animación 3D</span> en Maya.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROYECTOS UI / MOCKUPS ═══════════ -->
+  <section id="mockups">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ II ✦</span>
+      <h2 class="sec-title">Proyectos UI &amp; Mockups</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="grid">
+
+      <div class="card reveal">
+        <div class="card-media">
+          <img src="img/construccion_nivel_mockups.png" alt="Construcción de Nivel Mindsy" class="zoomable">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Game Design · Nivel · Dirección de Arte</span>
+          <h3 class="card-title">Mindsy — Construcción de Nivel</h3>
+          <p class="card-desc">Juego educativo para niños con aprendizaje de inglés y matemáticas. Como Directora de Arte diseñé y construí los niveles del juego: layouts, visuales, interfaz y toda la experiencia jugable.</p>
+          <div class="card-tools">
+            <span class="tool">Dirección de Arte</span>
+            <span class="tool">Level Design</span>
+            <span class="tool">UI Infantil</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <img src="img/diseño_figma.png" alt="Diseño Figma Raíces al Plato" class="zoomable">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Mockup · Figma · Mascota · Web</span>
+          <h3 class="card-title">Raíces al Plato — Web Gastronómica</h3>
+          <p class="card-desc">Junto a una compañera diseñamos los visuales completos en Figma para la página web. Yo creé la mascota oficial de la plataforma: <em>Duki</em>, el perrito guía bogotano.</p>
+          <div class="card-tools">
+            <span class="tool">Figma</span>
+            <span class="tool">Diseño Web</span>
+            <span class="tool">Mascota</span>
+            <span class="tool">Ilustración</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <img src="img/app_jardinerto.png" alt="App Mi Garden" class="zoomable">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">UI Design · Mascota · Logo</span>
+          <h3 class="card-title">Mi Garden — App de Cuidado de Plantas</h3>
+          <p class="card-desc">Diseñé la interfaz completa de la app y di vida a <em>Alvarito</em>, nuestra mascota gnomo amigable. También creé el logo oficial de Mi Garden.</p>
+          <div class="card-tools">
+            <span class="tool">Figma</span>
+            <span class="tool">Illustrator</span>
+            <span class="tool">Mascota</span>
+            <span class="tool">Logo Design</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ DISEÑO DE PERSONAJE ═══════════ -->
+  <section id="personaje" class="bg-alt">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ III ✦</span>
+      <h2 class="sec-title">Diseño de Personaje</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="wide-wrap">
+
+      <!-- ALVARITO -->
+      <div class="wide-card reveal">
+        <div class="wide-media">
+          <img src="img/5.png" alt="Alvarito mascota Mi Garden" class="zoomable">
+        </div>
+        <div class="wide-info">
+          <span class="card-tag">Mascota · Mi Garden · Diseño de Personaje</span>
+          <h3 class="card-title">Alvarito — Mascota de Mi Garden</h3>
+          <p class="card-desc">Un gnomo de espíritu amigable y tierno diseñado para conectar con el usuario desde el primer momento. Con variantes de color y distintos estados emocionales para la UI.</p>
+          <ul class="role-list">
+            <li>Concepto y diseño de personaje completo</li>
+            <li>Variantes de color (3 paletas distintas)</li>
+            <li>Expresiones faciales y poses para la interfaz</li>
+            <li>Animación de la mascota para la app</li>
+          </ul>
+          <div class="card-tools">
+            <span class="tool">Illustrator</span>
+            <span class="tool">Procreate</span>
+            <span class="tool">Character Design</span>
+          </div>
+          <div class="char-gallery">
+            <div class="char-img-wrap"><img src="img/1.png" alt="Alvarito versión 1" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/2.png" alt="Alvarito variantes de color" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/3.png" alt="Alvarito expresiones" class="zoomable"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DUKI -->
+      <div class="wide-card wide-card--flip reveal">
+        <div class="wide-info">
+          <span class="card-tag">Mascota · Raíces al Plato · Diseño de Personaje</span>
+          <h3 class="card-title">Duki — Mascota de Raíces al Plato</h3>
+          <p class="card-desc">Un perrito simpático y cálido que actúa como guía y compañero del usuario por la sazón de Bogotá, llevándolo a descubrir restaurantes y sabores de la ciudad.</p>
+          <ul class="role-list">
+            <li>Concepto y diseño de personaje desde cero</li>
+            <li>Variantes de color para distintos contextos</li>
+            <li>Poses de interacción y guía para la interfaz</li>
+            <li>Integrado en la identidad visual del proyecto</li>
+          </ul>
+          <div class="card-tools">
+            <span class="tool">Illustrator</span>
+            <span class="tool">Procreate</span>
+            <span class="tool">Character Design</span>
+          </div>
+          <div class="char-gallery">
+            <div class="char-img-wrap"><img src="img/diseño_pagina.png" alt="Diseño de página" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/diseño_personaje.png" alt="Diseño de personaje" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/diseño_personaje_pagina.png" alt="Personaje en página" class="zoomable"></div>
+          </div>
+        </div>
+        <div class="wide-media">
+          <img src="img/aporte_diseño.png" alt="Duki mascota Raíces al Plato" class="zoomable">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ VIDEOJUEGOS ═══════════ -->
+  <section id="videojuegos">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ IV ✦</span>
+      <h2 class="sec-title">Videojuegos</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="wide-wrap">
+
+      <!-- PHYSICS GOAL -->
+      <div class="wide-card reveal">
+        <div class="wide-media video-wrap">
+          <video src="img/physics.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/>
+              <polygon points="10,8 18,12 10,16" fill="#c084fc"/>
+            </svg>
+          </div>
+        </div>
+        <div class="wide-info">
+          <span class="card-tag">Videojuego · Pixel Art · Arte 2D Completo</span>
+          <h3 class="card-title">Physics Goal — Fútbol Pixel Art</h3>
+          <p class="card-desc">Todo el arte del juego de fútbol estilo pixel art está hecho por mí: 2 personajes, un fondo de cancha, una pelota, todos los botones de la interfaz y las animaciones del juego.</p>
+          <ul class="role-list">
+            <li>2 personajes jugadores con animaciones</li>
+            <li>Fondo de escenario (cancha) pixel art</li>
+            <li>Pelota con física animada</li>
+            <li>Botones e interfaz completa en pixel art</li>
+          </ul>
+          <div class="card-tools">
+            <span class="tool">Pixel Art</span>
+            <span class="tool">Animación</span>
+            <span class="tool">Game Art</span>
+          </div>
+          <div class="char-gallery">
+            <div class="char-img-wrap"><img src="img/futbol_personaje.png" alt="Personaje fútbol" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/Sprite-0001.gif" alt="Sprite animado" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/direccion_artistica_luna_2.png" alt="Dirección artística" class="zoomable"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MINDSY JUEGO -->
+      <div class="wide-card wide-card--flip reveal">
+        <div class="wide-info">
+          <span class="card-tag">Videojuego Educativo · Dirección de Arte · Niños</span>
+          <h3 class="card-title">Mindsy — Juego Educativo para Niños</h3>
+          <p class="card-desc">Un juego repleto de visuales hermosas y llamativas para niños. El personaje principal es totalmente personalizable al gusto de cada jugador, que puede modificar su apariencia antes de comenzar a jugar inglés y matemáticas.</p>
+          <ul class="role-list">
+            <li>Dirección de arte integral del proyecto</li>
+            <li>Sistema de personalización de personaje</li>
+            <li>Interfaz UI atractiva para público infantil</li>
+            <li>Visuales, iconos, fondos y animaciones del juego</li>
+          </ul>
+          <div class="card-tools">
+            <span class="tool">Dirección de Arte</span>
+            <span class="tool">UI Infantil</span>
+            <span class="tool">Game Design</span>
+            <span class="tool">Illustrator</span>
+          </div>
+          <div class="char-gallery">
+            <div class="char-img-wrap"><img src="img/english_Game1.png" alt="Mindsy inglés" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/gato_nivel_piano .png" alt="Nivel piano" class="zoomable"></div>
+            <div class="char-img-wrap"><img src="img/sss.jpg" alt="Felicitaciones" class="zoomable"></div>
+          </div>
+        </div>
+        <div class="wide-media video-wrap">
+          <video src="img/mindsyy.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/>
+              <polygon points="10,8 18,12 10,16" fill="#c084fc"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ MODELADO 3D ═══════════ -->
+  <section id="modelado3d" class="bg-alt">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ V ✦</span>
+      <h2 class="sec-title">Modelado 3D</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <p class="section-sub reveal">Modelado, texturizado y animación en Autodesk Maya</p>
+    <div class="grid">
+
+      <div class="card reveal">
+        <div class="card-media">
+          <img src="img/render.jpeg" alt="Render 3D" class="zoomable">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Modelado 3D · Personaje · Maya</span>
+          <h3 class="card-title">Personaje 3D — Modelado y Rig</h3>
+          <p class="card-desc">Modelado completo de personaje en Maya con texturizado, rigging básico y preparación para animación.</p>
+          <div class="card-tools">
+            <span class="tool">Maya</span>
+            <span class="tool">Texturizado</span>
+            <span class="tool">Rigging</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <img src="img/tetera.jpeg" alt="Tetera 3D" class="zoomable">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Modelado 3D · Props</span>
+          <h3 class="card-title">Props &amp; Escenografía 3D</h3>
+          <p class="card-desc">Modelado de objetos y elementos de escenario en Maya para proyectos de videojuego y entrega académica.</p>
+          <div class="card-tools">
+            <span class="tool">Maya</span>
+            <span class="tool">UV Mapping</span>
+            <span class="tool">Texturizado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media card-media--video video-wrap">
+          <video src="img/primera-persona.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/>
+              <polygon points="10,8 18,12 10,16" fill="#c084fc"/>
+            </svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación 3D · Maya</span>
+          <h3 class="card-title">Animaciones 3D — Entregas Académicas</h3>
+          <p class="card-desc">Ciclos de animación y escenas animadas en Maya, incluyendo cámara FNAF y animaciones de entrega de grupo.</p>
+          <div class="card-tools">
+            <span class="tool">Maya</span>
+            <span class="tool">Animación</span>
+            <span class="tool">Render</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ ILUSTRACIÓN ═══════════ -->
+  <section id="ilustracion">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ VI ✦</span>
+      <h2 class="sec-title">Ilustración</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <p class="section-sub reveal">Arte digital personal · Fanart · Personajes originales · @Moucheko</p>
+    <div class="gallery reveal">
+      <div class="gal-item gal-wide">
+        <img src="img/miku.png" alt="Miku" class="zoomable">
+        <div class="gal-overlay"><span>Miku</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/LOS EVANGELIZADORES.png" alt="Los Evangelizadores" class="zoomable">
+        <div class="gal-overlay"><span>Los Evangelizadores</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/willow y hunter.jpg" alt="Willow y Hunter" class="zoomable">
+        <div class="gal-overlay"><span>Willow y Hunter</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/sonid.png" alt="Sonid" class="zoomable">
+        <div class="gal-overlay"><span>Sonid</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/shadow .png" alt="Shadow" class="zoomable">
+        <div class="gal-overlay"><span>Shadow</span></div>
+      </div>
+      <div class="gal-item gal-wide">
+        <img src="img/amyrose.png" alt="Amy Rose" class="zoomable">
+        <div class="gal-overlay"><span>Amy Rose</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/wow.png" alt="Wow" class="zoomable">
+        <div class="gal-overlay"><span>Wow</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/lovers.png" alt="Lovers" class="zoomable">
+        <div class="gal-overlay"><span>Lovers</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/my wawi.png" alt="My Wawi" class="zoomable">
+        <div class="gal-overlay"><span>My Wawi</span></div>
+      </div>
+      <div class="gal-item">
+        <img src="img/primera escena.gif" alt="Primera escena" class="zoomable">
+        <div class="gal-overlay"><span>Primera Escena</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ANIMACIÓN 2D & 3D ═══════════ -->
+  <section id="animacion" class="bg-alt">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ VII ✦</span>
+      <h2 class="sec-title">Animación 2D &amp; 3D</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="grid">
+
+      <div class="card reveal">
+        <div class="card-media card-media--video video-wrap">
+          <video src="img/Multiplano.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c084fc"/></svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación 2D · Walk Cycle · Animales</span>
+          <h3 class="card-title">Bunny — Walk Cycle &amp; Animales</h3>
+          <p class="card-desc">Ciclo de caminata de conejo con anatomía y movimiento naturales, acompañado de otros animales con sus propios ciclos de movimiento.</p>
+          <div class="card-tools"><span class="tool">Frame by Frame</span><span class="tool">Animate</span></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media">
+          <img src="img/la_llegada_de_alvaro.gif" alt="Alvarito animado" class="zoomable">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación 2D · Mascota · Mi Garden</span>
+          <h3 class="card-title">Animación Mascota — Alvarito</h3>
+          <p class="card-desc">Animación completa de la mascota Alvarito para la app Mi Garden, con estados idle, interacción y expresiones emocionales.</p>
+          <div class="card-tools"><span class="tool">Frame by Frame</span><span class="tool">Character Anim.</span></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media card-media--video video-wrap">
+          <video src="img/En busqueda de la esmeralda (1).mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c084fc"/></svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación 2D · Entrega Final</span>
+          <h3 class="card-title">En Busca de la Esmeralda</h3>
+          <p class="card-desc">Pieza de animación 2D de entrega final del curso, con personajes propios, escenario y narrativa visual completa.</p>
+          <div class="card-tools"><span class="tool">Animate</span><span class="tool">Frame by Frame</span></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media card-media--video video-wrap">
+          <video src="img/parcial-segundo-cortemp4.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c084fc"/></svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación · Trabajo Grupal</span>
+          <h3 class="card-title">Entrega Grupal — Animación</h3>
+          <p class="card-desc">Producción animada grupal donde desarrollé la parte visual, personajes y ambientación del proyecto.</p>
+          <div class="card-tools"><span class="tool">Animación 2D</span><span class="tool">Colaboración</span></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media card-media--video video-wrap">
+          <video src="img/primera-persona.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c084fc"/></svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación 3D · Cámara · Maya</span>
+          <h3 class="card-title">Entrega Cámara — FNAF Style</h3>
+          <p class="card-desc">Ejercicio de animación de cámara en Maya inspirado en la estética de Five Nights at Freddy's, con movimiento estático-tenso y transiciones de corte.</p>
+          <div class="card-tools"><span class="tool">Maya</span><span class="tool">Camera Anim.</span></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="card-media card-media--video video-wrap">
+          <video src="img/circo.mp4" muted loop playsinline></video>
+          <div class="play-overlay">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c084fc" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c084fc"/></svg>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Animación 3D · Costal · Circo</span>
+          <h3 class="card-title">Entrega Costal — Circo</h3>
+          <p class="card-desc">Animación 3D con temática de circo, modelado y animación de props y personaje tipo costal con movimientos expresivos.</p>
+          <div class="card-tools"><span class="tool">Maya</span><span class="tool">3D Anim.</span><span class="tool">Props</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ GAME JAMS ═══════════ -->
+  <section id="gamejams">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ VIII ✦</span>
+      <h2 class="sec-title">Game Jams</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <p class="section-sub reveal">Participaciones en eventos de creación de videojuegos</p>
+    <div class="jam-grid">
+
+      <!-- OCEANIKA -->
+      <div class="jam-card reveal">
+        <div class="jam-badge">🌊 CEIMA 2025</div>
+        <h3 class="jam-title">Oceanika</h3>
+        <p class="jam-event">CEIMA 2025 · Game Jam</p>
+        <p class="jam-desc">
+          Juego estilo pixel art donde el jugador limpia el mar recogiendo basura,
+          con animaciones de peces y vida marina integradas. Una experiencia
+          colorida y concienciada con el medioambiente.
+        </p>
+        <div class="jam-roles">
+          <span class="jam-role">Arte 2D</span>
+          <span class="jam-role">Pixel Art</span>
+          <span class="jam-role">Animación</span>
+          <span class="jam-role">Fondos</span>
+        </div>
+        <div class="jam-media-grid">
+          <div class="jam-img-wrap"><img src="img/OCEANIKA.png" alt="Oceanika screenshot 1" class="zoomable"></div>
+          <div class="jam-img-wrap"><img src="img/OCEANIKA2.png" alt="Oceanika screenshot 2" class="zoomable"></div>
+          <div class="jam-img-wrap"><img src="img/OCEANIKA3.png" alt="Oceanika arte" class="zoomable"></div>
+          <div class="jam-img-wrap jam-video-wrap video-wrap">
+            <video src="img/oceanikaa.mp4" muted loop playsinline></video>
+            <div class="play-overlay">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c9a84c" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c9a84c"/></svg>
+            </div>
+          </div>
+        </div>
+        <a href="https://itch.io/jam/ceima-2025/rate/3972270" class="jam-link" target="_blank">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+          </svg>
+          Ver en itch.io
+        </a>
+      </div>
+
+      <!-- LETHAL BOOM -->
+      <div class="jam-card reveal">
+        <div class="jam-badge">💥 EA × Uniandes</div>
+        <h3 class="jam-title">Lethal Boom</h3>
+        <p class="jam-event">Game Jam EA &amp; Universidad de los Andes</p>
+        <p class="jam-desc">
+          Game Jam organizada por EA y la Universidad de los Andes.
+          Al ser la única artista del equipo, hice todo el arte del juego
+          desde cero: personajes, escenarios e interfaz.
+        </p>
+        <div class="jam-roles">
+          <span class="jam-role">Arte Completo</span>
+          <span class="jam-role">Personajes</span>
+          <span class="jam-role">UI Design</span>
+          <span class="jam-role">Efectos</span>
+        </div>
+        <div class="jam-media-grid">
+          <div class="jam-img-wrap"><img src="img/creditos_anima.png" alt="Lethal Boom créditos" class="zoomable"></div>
+          <div class="jam-img-wrap"><img src="img/lethal_boom.png" alt="Lethal Boom screenshot" class="zoomable"></div>
+          <div class="jam-img-wrap"><img src="img/direccion_artistica_luna.png" alt="Dirección artística" class="zoomable"></div>
+          <div class="jam-img-wrap jam-video-wrap video-wrap">
+            <video src="img/LethalBoom.mp4" muted loop playsinline></video>
+            <div class="play-overlay">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#c9a84c" stroke-width="1.5" fill="rgba(13,11,15,0.5)"/><polygon points="10,8 18,12 10,16" fill="#c9a84c"/></svg>
+            </div>
+          </div>
+        </div>
+        <a href="https://mael047.itch.io/lethal-boom" class="jam-link" target="_blank">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+          </svg>
+          Ver en itch.io
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACTO ═══════════ -->
+  <section id="contact">
+    <div class="sec-head reveal">
+      <span class="sec-eye">✦ IX ✦</span>
+      <h2 class="sec-title">Contacto</h2>
+      <div class="sec-rule"></div>
+    </div>
+    <div class="contact-wrap reveal">
+      <p class="contact-line">
+        ¿Tienes un proyecto, una idea, o simplemente quieres
+        hablar de arte y videojuegos? No dudes en escribirme.
+      </p>
+      <div class="contact-btns">
+        <a href="mailto:lunichoco@gmail.com" class="cbtn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          Lunichoco@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/luna-alexandra-chocontá-celis-2a3251368/" target="_blank" class="cbtn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+          Luna Alexandra Chocontá Celis
+        </a>
+        <a href="https://www.instagram.com/moucheko/" target="_blank" class="cbtn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          @Moucheko
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer>
+    <p>© 2026 <span>Luna Alexandra Choconta Celis</span>
+       · Ingeniera en Multimedia · Universidad Militar Nueva Granada · Bogotá, Colombia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
